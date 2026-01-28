@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+   background: #0f172a;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 14px 0;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #e5e7eb;
+}
+
+.logo-icon {
+  margin-right: 6px;
+}
+
+
+
+.nav-links a {
+  color: white;          /* makes links white */
+  text-decoration: none; /* removes underline */
+  margin-left: 20px;     /* spacing between links */
+  font-weight: 500;
+  transition: color 0.3s ease; /* smooth hover */
+}
+
+.nav-links,  a:hover {
+  color: #2563eb; /* optional: hover effect */
+}
+
+
+.auth-buttons a {
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.signin {
+  color: #fff;
+}
+
+.signup {
+  background: #2563eb;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+/* ===== AGENTS PAGE ===== */
+.agents-page {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.agents-page h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 40px;
+}
+
+/* Grid */
+.agents-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* Agent Card */
+.agent-card {
+  background: white;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.agent-card:hover {
+  transform: translateY(-6px);
+}
+
+.agent-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.agent-card h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.role {
+  color: #2563eb;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.location {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+.contact {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+/* Button */
+.profile-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 22px;
+  background-color: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.profile-btn:hover {
+  background-color: #1e40af;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .nav-links {
+    display: none;
+  }
+}

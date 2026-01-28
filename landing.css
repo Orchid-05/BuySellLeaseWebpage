@@ -1,0 +1,252 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #0f172a;
+  padding: 15px 40px;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+ 
+}
+
+.nav-links a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.auth-buttons a {
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.signin {
+  color: #fff;
+}
+
+.signup {
+  background: #2563eb;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+/* HERO */
+.hero {
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    rgba(15,23,42,0.7),
+    rgba(15,23,42,0.7)
+  ),
+  url("https://images.unsplash.com/photo-1568605114967-8130f3a36994") center/cover;
+  color: #fff;
+  text-align: center;
+position: relative;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 20vh;
+}
+
+.hero-buttons a {
+  margin: 0 10px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.primary-btn {
+  background: #2563eb;
+  color: #fff;
+}
+
+.secondary-btn {
+  border: 2px solid #fff;
+  color: #fff;
+}
+/* PROPERTY SEARCH BOX */
+.property-search {
+  position: absolute;
+  top: 60%; /* vertical position inside hero */
+  left: 50%; /* horizontal center */
+  transform: translate(-50%, -50%); /* truly center */
+  background: rgba(255, 255, 255, 0.9);
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 800px;
+  width: 90%; /* responsive width */
+}
+
+.property-search select,
+.property-search input {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  flex: 1 1 150px;
+  min-width: 120px;
+}
+
+.property-search .filter-btn,
+.property-search .search-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+
+.property-search .filter-btn {
+  background: #fff;
+  color: #2563eb;
+  border: 2px solid #2563eb;
+}
+
+.property-search .search-btn {
+  background: #2563eb;
+  color: #fff;}
+
+
+  /* Make all news card images same height */
+.card-img-top {
+  height: 200px;          /* adjust if you want taller/shorter */
+  object-fit: cover;     /* crops image without stretching */
+  width: 100%;
+}
+/* Make card content align consistently */
+.card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Push source button to bottom */
+.card-body .btn {
+  margin-top: auto;
+  height: 40px;              /* same height for all buttons */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* FEATURES */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 60px 40px;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* CTA */
+.cta {
+  background: #2563eb;
+  color: #fff;
+  padding: 60px 40px;
+  text-align: center;
+
+  /* Center content with max width */
+  max-width: 800px;  /* adjust as needed */
+  margin: 40px auto; /* vertical spacing + center horizontally */
+  border-radius: 12px; /* optional rounded edges */
+}
+
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #0f172a;
+  color: #fff;
+}
+
+/* NAVBAR HOVER EFFECTS - Fixed */
+.nav-links a {
+  position: relative;
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #2563eb;
+}
+
+/* Underline effect */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px; /* space below text */
+  height: 2px;
+  width: 0;
+  background: #2563eb;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%; /* expands underline on hover */
+}
+/* AUTH BUTTON HOVER EFFECTS */
+.auth-buttons .signin {
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.auth-buttons .signin:hover {
+  color: #2563eb; /* change text color on hover */
+  transform: translateY(-2px); /* slight lift effect */
+}
+
+.auth-buttons .signup {
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.auth-buttons .signup:hover {
+  background: #1d4ed8; /* slightly darker blue */
+  transform: translateY(-2px); /* slight lift effect */
+}

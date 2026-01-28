@@ -1,0 +1,169 @@
+/* ==========================
+   General Body
+========================== */
+body {
+  background: #f5f7fa;
+  font-family: Arial, sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Full viewport height for sticky footer */
+}
+
+/* ==========================
+   Navbar
+========================== */
+.navbar {
+  background: #0f172a;
+  padding: 15px 40px;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo span {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.nav-links a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #2563eb;
+}
+
+.auth-buttons a {
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.signin {
+  color: #fff;
+}
+
+.signup {
+  background: #2563eb;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.signup:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* ==========================
+   Registration / Pricing Cards
+========================== */
+.container.py-5 {
+  flex: 1; /* allows container to grow and push footer down */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.row.text-center {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #fff;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.card-header {
+  background: #f7f7f7;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+  padding: 20px;
+}
+
+.card-title {
+  font-size: 2rem;
+  margin: 20px 0;
+}
+
+.pricing-card-title small {
+  font-size: 1rem;
+  color: #666;
+}
+
+ul.list-unstyled li {
+  margin: 10px 0;
+}
+
+.btn-lg {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-lg:hover {
+  transform: translateY(-2px);
+}
+
+/* ==========================
+   Footer
+========================== */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #0f172a;
+  color: #fff;
+  margin-top: auto; /* pushes footer to bottom */
+}
+
+/* ==========================
+   Responsive
+========================== */
+@media (max-width: 992px) {
+  .row.text-center {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .col-lg-4 {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    margin-top: 10px;
+  }
+
+  .auth-buttons {
+    margin-top: 10px;
+  }
+}

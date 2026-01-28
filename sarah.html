@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarah Williams | BuySellLease</title>
+  <link rel="stylesheet" href="../css/sarah.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar">
+  <div class="navbar-container">
+    <a href="../html/landing.html" class="logo">🏠 BuySellLease</a>
+    <nav>
+      <a href="agents.html">Agents</a>
+      <a href="#">Buy/Rent</a>
+      <a href="#">Services</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== AGENT HEADER ===== -->
+<section class="agent-header">
+  <img src="https://via.placeholder.com/180" alt="Sarah Williams">
+  <div class="agent-info">
+    <h1>Sarah Williams</h1>
+    <p class="role">Senior Property Agent</p>
+    <p class="location">📍 Sydney, NSW</p>
+    <p class="contact">📞 0401 234 567</p>
+    <p class="contact">✉️ sarah@BuySellLease.com</p>
+  </div>
+</section>
+
+<!-- ===== ABOUT AGENT ===== -->
+<section class="about-agent">
+  <h2>About Sarah</h2>
+  <p>
+    Sarah is a senior property agent with over 10 years of experience in
+    residential and commercial real estate. She specialises in helping clients
+    find premium properties across Sydney.
+  </p>
+</section>
+
+<!-- ===== LISTED PROPERTIES ===== -->
+<section class="properties">
+  <h2>Listed Properties</h2>
+  <div class="property-grid">
+
+    <!-- Property Card 1 -->
+    <div class="property-card">
+      <div class="carousel">
+        <img src="../assets/1.jpg" class="active" alt="">
+        <img src="../assets/2.webp" alt="">
+        <img src="../assets/3.jpg" alt="">
+        <div class="carousel-buttons">
+          <button class="prev">◀</button>
+          <button class="next">▶</button>
+        </div>
+      </div>
+      <h3>Luxury Apartment</h3>
+      <p>Sydney CBD</p>
+      <p class="price">$950,000</p>
+    </div>
+
+    <!-- Property Card 2 -->
+    <div class="property-card">
+      <div class="carousel">
+        <img src="https://via.placeholder.com/300x200?text=Family+1" class="active" alt="">
+        <img src="https://via.placeholder.com/300x200?text=Family+2" alt="">
+        <div class="carousel-buttons">
+          <button class="prev">◀</button>
+          <button class="next">▶</button>
+        </div>
+      </div>
+      <h3>Family Home</h3>
+      <p>Parramatta</p>
+      <p class="price">$1,200,000</p>
+    </div>
+
+    <!-- Property Card 3 -->
+    <div class="property-card">
+      <div class="carousel">
+        <img src="https://via.placeholder.com/300x200?text=Studio+1" class="active" alt="">
+        <img src="https://via.placeholder.com/300x200?text=Studio+2" alt="">
+        <img src="https://via.placeholder.com/300x200?text=Studio+3" alt="">
+        <div class="carousel-buttons">
+          <button class="prev">◀</button>
+          <button class="next">▶</button>
+        </div>
+      </div>
+      <h3>Modern Studio</h3>
+      <p>Bondi</p>
+      <p class="price">$720,000</p>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  // PROPERTY CARD CAROUSELS
+  const cards = document.querySelectorAll('.property-card');
+
+  cards.forEach(card => {
+    const images = card.querySelectorAll('img');
+    let idx = 0;
+
+    card.querySelector('.prev').addEventListener('click', () => {
+      images[idx].classList.remove('active');
+      idx = (idx - 1 + images.length) % images.length;
+      images[idx].classList.add('active');
+    });
+
+    card.querySelector('.next').addEventListener('click', () => {
+      images[idx].classList.remove('active');
+      idx = (idx + 1) % images.length;
+      images[idx].classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>

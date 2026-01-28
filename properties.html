@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Properties | BuySellLease</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Properties CSS -->
+  <link rel="stylesheet" href="../css/properties.css" />
+</head>
+<body>
+
+<!-- ===== HERO SEARCH SECTION ===== -->
+<section class="property-hero">
+  <div class="hero-content">
+    <h1>Find Your Perfect Property</h1>
+    <p>Search houses, apartments and villas across Australia</p>
+
+    <div class="search-box">
+      <select>
+        <option>Buy</option>
+        <option>Rent</option>
+      </select>
+
+      <input type="text" placeholder="City, suburb or postcode" />
+
+      <select>
+        <option>Property Type</option>
+        <option>Apartment</option>
+        <option>House</option>
+        <option>Villa</option>
+      </select>
+
+      <button>Search</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROPERTIES LIST ===== -->
+<section class="properties-section">
+  <div class="container">
+    <div class="row g-4 justify-content-center">
+
+      <!-- PROPERTY CARD -->
+      <div class="col-md-4 col-lg-3">
+        <div class="property-card">
+
+          <!-- Image Carousel -->
+          <div id="prop1" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994" alt="">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c" alt="">
+              </div>
+            </div>
+          </div>
+
+          <div class="property-body">
+            <h5>Modern Apartment</h5>
+            <p>Sydney • 2 Bed • 1 Bath</p>
+            <span class="price">$750,000</span>
+            <a href="#" class="btn btn-primary mt-auto">View Details</a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PROPERTY CARD -->
+      <div class="col-md-4 col-lg-3">
+        <div class="property-card">
+
+          <div id="prop2" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be" alt="">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea" alt="">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1600585154154-6d47a09f9cbb" alt="">
+              </div>
+            </div>
+          </div>
+
+          <div class="property-body">
+            <h5>Family Home</h5>
+            <p>Brisbane • 3 Bed • 2 Bath</p>
+            <span class="price">$980,000</span>
+            <a href="#" class="btn btn-primary mt-auto">View Details</a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

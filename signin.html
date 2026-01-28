@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | BuySellLease</title>
+  <link rel="stylesheet" href="../css/auth.css">
+  <style>
+    /* Social login buttons style */
+    .social-login {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 20px 0;
+    }
+
+    .social-login button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      color: #fff;
+      transition: transform 0.2s ease;
+    }
+
+    .social-login button:hover {
+      transform: translateY(-2px);
+    }
+
+    .google-btn {
+      background: #db4437;
+    }
+
+    .facebook-btn {
+      background: #4267B2;
+    }
+
+    .twitter-btn {
+      background: #1DA1F2;
+    }
+
+    .social-login button img {
+      width: 20px;
+      height: 20px;
+    }
+
+    /* Keep rest of auth.css styling for .auth-container and .auth-card */
+  </style>
+</head>
+<body>
+
+  <div class="auth-container">
+    <div class="auth-card">
+
+      <h1>Sign In</h1>
+      <p class="subtitle">Sign in to your BuySellLease account</p>
+
+      <form>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" placeholder="••••••••" required>
+        </div>
+
+        <button type="submit" class="primary-btn">Continue</button>
+      </form>
+
+      <!-- Social login buttons -->
+      <div class="social-login">
+        <button class="google-btn">
+          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/google.svg" alt="Google">
+          Continue with Google
+        </button>
+        <button class="facebook-btn">
+          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook">
+          Continue with Facebook
+        </button>
+        <button class="twitter-btn">
+          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter">
+          Continue with Twitter
+        </button>
+      </div>
+
+      <p class="switch">
+        Don't have an account?
+        <a href="../html/signup.html">SignUp</a>
+      </p>
+
+    </div>
+  </div>
+
+</body>
+</html>
